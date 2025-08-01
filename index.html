@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ism</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing:border-box;
+    }
+    ul{
+        display: flex;
+        gap:10px;
+        list-style:none ;
+        font-size: 26px;
+        text-align: end;
+
+    }
+    nav{
+        background-color: brown;
+        color: white;
+        padding: 10px;
+        display: flex;
+        justify-content: space-between;
+    }
+    main{
+        display: flex;
+        width: 100vw;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+    }
+    .text{
+        padding: 3rem;
+          width: 100%;
+    }
+    .text>p{
+        max-width: 500px;
+    }
+    .image-container{
+        display: flex;
+        width: 100%;
+        align-items: center;
+        justify-content: start;
+    }
+    .image-container>img{
+        border-radius: 50%;
+    }
+</style>
+<body>
+    <nav>
+        <span>Logo</span>
+        <ul>
+        <li>Asosiy</li>
+        <li>Men Haqimda</li>
+        <li>O'qishlarim</li>
+        <li>Aloqa</li>
+        </ul>
+    </nav>
+    <main>
+            <div class="text">
+                <h2>jorabek</h2>
+                <p>IT - front end talaba</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis ratione perferendis delectus eum laudantium enim, dolorum commodi accusantium possimus neque.</p>
+            </div>
+            <div class="image-container"><img src="https://images.pexels.com/photos/14653174/pexels-photo-14653174.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="" height="300" width="300"></div>
+    </main>
+</body>
+</html>
